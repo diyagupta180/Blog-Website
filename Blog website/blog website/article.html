@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">← Back</a>
+</nav>
+
+<div class="article">
+  <img id="image" class="article-img">
+  <h1 id="title"></h1>
+  <p id="content"></p>
+</div>
+
+<script>
+const blog = JSON.parse(localStorage.getItem("selectedBlog"));
+
+document.getElementById("title").innerText = blog.title;
+document.getElementById("content").innerText = blog.content;
+document.getElementById("image").src = blog.image;
+</script>
+
+</body>
+</html>

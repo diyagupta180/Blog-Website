@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h2 class="center">Admin Panel</h2>
+
+<form id="blogForm" class="form">
+  <input type="text" id="title" placeholder="Title" required>
+  <input type="text" id="image" placeholder="Image URL" required>
+  <textarea id="content" placeholder="Content" required></textarea>
+  
+  <select id="category">
+    <option value="tech">Tech</option>
+    <option value="life">Life</option>
+  </select>
+
+  <button>Add Blog</button>
+</form>
+
+<div id="adminBlogs" class="grid"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
